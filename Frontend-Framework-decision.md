@@ -17,7 +17,7 @@ The GCP Pathfinder application needs a front end framework for users to interact
 
 ## Decision Outcome
 
-Chosen option: React, because it offers reusable components and is consistent and seamless. It is the best option for this project since it contains reusable components, open-source library and a variety of tools, and is good for smaller applications like this one. There is an extensive developer community that is available to ask questions too and troubleshoot problems. 
+Chosen option: ***React***, because it offers reusable components and is consistent and seamless. It is the best option for this project since it contains reusable components, open-source library and a variety of tools, and is good for smaller applications like this one. There is an extensive developer community that is available to ask questions too and troubleshoot problems. 
 
 ## Pros and Cons of the Options 
 
