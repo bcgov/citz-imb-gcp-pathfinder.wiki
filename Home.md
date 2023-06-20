@@ -1,3 +1,3 @@
-Welcome to the citz-imb-gcp-pathfinder wiki!
+## Contents
 
-Here you'll find information such as decisions being 
+## About the Project
